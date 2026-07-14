@@ -1,0 +1,22 @@
+{
+  "name": "automation-playwright-agent",
+  "version": "1.0.0",
+  "description": "UI automation and accessibility testing for demoblaze.com using Playwright, Cucumber, TypeScript, and axe-core",
+  "scripts": {
+    "test": "cucumber-js --config cucumber.js",
+    "test:ui": "cucumber-js --config cucumber.js --tags '@ui'",
+    "test:accessibility": "cucumber-js --config cucumber.js --tags '@accessibility'",
+    "postinstall": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.12.1",
+    "@cucumber/cucumber": "^13.0.0",
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^22.10.0",
+    "axe-core": "^4.12.1",
+    "playwright": "^1.61.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
